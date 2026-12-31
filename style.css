@@ -61,21 +61,6 @@ a img {
 /* =Layout
 -------------------------------------------------------------- */
 
-
-
-div.abstract
-{
-	/*display: block;*/
-	display: none; 
-	margin-left: 20pt;
-	width: 560px;
-	line-height: 150%;
-	background: #B3D7DD;
-	/*background: none;*/
-	/*background: #F2F2F2;*/
-}
-
-
 /*
 LAYOUT: Two columns
 DESCRIPTION: Two-column fixed layout with one sidebar right of content
